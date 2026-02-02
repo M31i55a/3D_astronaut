@@ -2,8 +2,6 @@
 
 This repository showcases a real-time 3D scene built with Three.js. The project features animated fireflies and an imported FBX model with animation.
 
-Tutorial on [YouTube](https://youtu.be/1sXqcs7F7g0)
-
 ## Features
 
 - **Animated Fireflies**: Dynamically orbiting fireflies with glow effects.
@@ -14,10 +12,11 @@ Astronaut by Poly by Google [CC-BY](https://creativecommons.org/licenses/by/3.0/
 ## Installation
 
 Clone the repository:
-   ```bash
-   git clone https://github.com/bobbyroe/fireflies.git
-   cd fireflies
-   ```
+
+```bash
+git clone https://github.com/bobbyroe/fireflies.git
+cd fireflies
+```
 
 ### Scene Overview
 
@@ -34,11 +33,6 @@ Clone the repository:
 - [Three.js](https://threejs.org/): JavaScript 3D library for rendering the scene.
 - `FBXLoader`: Loader for importing FBX files into the scene.
 - `OrbitControls`: Enables interactive camera manipulation.
-
-
-## Demo
-
-[Fireflies](bobbyroe.github.io/fireflies)
 
 ## Contributing
 
